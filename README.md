@@ -4,7 +4,7 @@
 
 import Foundation
 
-// Define a custom User data test-ind-api fyinformation cc structure to store user information
+// Define a custom User data api arealwaston icu structure to store user information
 struct User {
     // User properties
     let username: String
